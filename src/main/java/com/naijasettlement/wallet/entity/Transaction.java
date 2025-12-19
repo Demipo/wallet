@@ -1,6 +1,5 @@
 package com.naijasettlement.wallet.entity;
 
-import com.naijasettlement.wallet.enums.TransactionType;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

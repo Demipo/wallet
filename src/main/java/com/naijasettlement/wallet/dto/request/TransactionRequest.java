@@ -26,5 +26,4 @@ public class TransactionRequest {
     @Enumerated(EnumType.STRING)
     private TransactionType type;
 
-
 }
